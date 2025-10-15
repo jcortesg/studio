@@ -139,6 +139,21 @@ export default function Home() {
           </div>
         </div>
       </section>
+      
+      {/* Closing Quote Section */}
+      <section className="py-16 md:py-24 bg-secondary/10">
+        <div className="container mx-auto px-4 text-center">
+          <blockquote className="max-w-3xl mx-auto">
+            <h2 className="font-headline text-3xl md:text-4xl text-foreground">
+              &ldquo;Eres una obra maestra, creada con un propósito divino. Camina en tu luz y florece en tu propia gracia.&rdquo;
+            </h2>
+            <footer className="mt-6 text-md text-muted-foreground">
+              Con amor, para ti.
+            </footer>
+          </blockquote>
+        </div>
+      </section>
+
     </div>
   );
 }
