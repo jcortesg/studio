@@ -7,6 +7,12 @@
       "imageHint": "sunrise landscape"
     },
     {
+      "id": "devotional-book",
+      "description": "A beautiful devotional book titled 'Tiempo Divino' by Karen Ortiz.",
+      "imageUrl": "https://picsum.photos/seed/devocional1/600/800",
+      "imageHint": "devotional book"
+    },
+    {
       "id": "blog-post-1",
       "description": "An open book with a warm light shining on it, symbolizing faith and knowledge.",
       "imageUrl": "https://picsum.photos/seed/fe1/600/400",

@@ -3,10 +3,11 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, BookOpen } from 'lucide-react';
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'home-hero-video');
+  const devotionalImage = PlaceHolderImages.find((img) => img.id === 'devotional-book');
 
   return (
     <div className="flex flex-col">
@@ -52,8 +53,46 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Devotional Section */}
+      <section className="py-16 md:py-24 bg-secondary/20">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+            <div className="relative w-full h-96 md:h-[500px] rounded-lg overflow-hidden shadow-2xl group">
+              {devotionalImage && (
+                 <Image
+                    src={devotionalImage.imageUrl}
+                    alt={devotionalImage.description}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-ai-hint={devotionalImage.imageHint}
+                  />
+              )}
+               <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+            </div>
+            <div className="text-center md:text-left">
+              <h3 className="font-headline text-3xl md:text-4xl font-bold text-foreground">
+                Devocional "Tiempo Divino"
+              </h3>
+              <p className="mt-4 text-lg text-muted-foreground">
+                Descubre la mujer que Dios diseñó en ti. Un viaje de 31 días para conectar con tu propósito, fortalecer tu fe y florecer en la gracia divina.
+              </p>
+              <p className="mt-4 text-md text-muted-foreground italic">
+                Por Karen Ortiz
+              </p>
+              <Button asChild className="mt-8" size="lg">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <BookOpen className="mr-2" />
+                  Adquirir ahora
+                </a>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
       {/* Featured Content Section */}
-      <section className="py-16 md:py-24 bg-secondary/50">
+      <section className="py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8 text-center">
             <Link href="/blog">
