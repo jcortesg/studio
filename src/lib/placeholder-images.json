@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "home-hero-video",
+      "description": "A beautiful sunrise over a calm landscape, representing new beginnings and transformation.",
+      "imageUrl": "https://picsum.photos/seed/amanecer1/1920/1080",
+      "imageHint": "sunrise landscape"
+    },
+    {
+      "id": "blog-post-1",
+      "description": "An open book with a warm light shining on it, symbolizing faith and knowledge.",
+      "imageUrl": "https://picsum.photos/seed/fe1/600/400",
+      "imageHint": "open book"
+    },
+    {
+      "id": "blog-post-2",
+      "description": "A person looking out at a vast mountain range, contemplating their purpose.",
+      "imageUrl": "https://picsum.photos/seed/proposito1/600/400",
+      "imageHint": "mountain view"
+    },
+    {
+      "id": "blog-post-3",
+      "description": "Hands holding a small plant, a sign of gratitude and growth.",
+      "imageUrl": "https://picsum.photos/seed/gratitud1/600/400",
+      "imageHint": "holding plant"
+    },
+    {
+      "id": "blog-post-4",
+      "description": "A butterfly on a flower, symbolizing transformation and beauty.",
+      "imageUrl": "https://picsum.photos/seed/transformacion1/600/400",
+      "imageHint": "butterfly flower"
+    },
+    {
+      "id": "blog-post-5",
+      "description": "A lighthouse shining its beam in the dark, symbolizing guidance and faith.",
+      "imageUrl": "https://picsum.photos/seed/fe2/600/400",
+      "imageHint": "lighthouse beam"
+    },
+    {
+      "id": "blog-post-6",
+      "description": "A compass on an old map, representing finding one's purpose and direction.",
+      "imageUrl": "https://picsum.photos/seed/proposito2/600/400",
+      "imageHint": "compass map"
+    },
+    {
+      "id": "video-thumb-1",
+      "description": "Cinematic thumbnail of a person praying in a serene church.",
+      "imageUrl": "https://picsum.photos/seed/video1/800/450",
+      "imageHint": "person praying"
+    },
+    {
+      "id": "video-thumb-2",
+      "description": "Cinematic thumbnail of a group of people helping each other, representing community.",
+      "imageUrl": "https://picsum.photos/seed/video2/800/450",
+      "imageHint": "community help"
+    },
+    {
+      "id": "video-thumb-3",
+      "description": "Cinematic thumbnail of a majestic waterfall, symbolizing the power of nature and divinity.",
+      "imageUrl": "https://picsum.photos/seed/video3/800/450",
+      "imageHint": "majestic waterfall"
+    }
+  ]
 }
