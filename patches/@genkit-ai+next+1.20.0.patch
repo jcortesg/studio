@@ -1,0 +1,19 @@
+diff --git a/node_modules/@genkit-ai/next/package.json b/node_modules/@genkit-ai/next/package.json
+index 55d893b..207e781 100644
+--- a/node_modules/@genkit-ai/next/package.json
++++ b/node_modules/@genkit-ai/next/package.json
+@@ -34,6 +34,13 @@
+   "exports": {
+     "./package.json": "./package.json",
+     ".": {
++      "apphosting": {
++        "bun": "./lib/apphosting/index.js",
++        "node": "./lib/apphosting/index.js"
++      },
++      "edge-light": "./lib/edge/index.js",
++      "browser": "./lib/browser/index.js",
++      "worker": "./lib/browser/index.js",
+       "import": {
+         "types": "./lib/index.d.ts",
+         "default": "./lib/index.js"
+
