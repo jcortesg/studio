@@ -6,7 +6,7 @@ import Footer from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Nuevo Amanecer',
+  title: 'Dios todo lo hace nuevo',
   description:
     'Un espacio digital para transmitir paz, transformación y propósito.',
 };

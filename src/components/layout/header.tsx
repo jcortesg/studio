@@ -38,7 +38,7 @@ export default function Header() {
       <div className="container flex h-16 items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <Heart className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline text-xl">Nuevo Amanecer</span>
+          <span className="font-bold font-headline text-xl">Dios todo lo hace nuevo</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-6">
@@ -60,7 +60,7 @@ export default function Header() {
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" onClick={() => setIsMenuOpen(false)} className="flex items-center gap-2 mb-4">
                   <Heart className="h-6 w-6 text-primary" />
-                  <span className="font-bold font-headline text-xl">Nuevo Amanecer</span>
+                  <span className="font-bold font-headline text-xl">Dios todo lo hace nuevo</span>
                 </Link>
                 {navLinks.map((link) => (
                   <NavLink key={link.href} {...link} />
